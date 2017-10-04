@@ -36,13 +36,15 @@ https://github.com/torproject/torspec/blob/8aaa36d1a062b20ca263b6ac613b77a3ba1eb
 
 Requirements:
 
-* Initiator's RSA1024 identity key
-* Responder's RSA1024 identity key
+* Initiator's RSA1024 identity key (CERTS cell)
+* Responder's RSA1024 identity key (we have this)
 * Hash of bytes sent from responder to initiator until `AUTH_CHALLENGE`
 * Hash of bytes sent from initiator to responder until `CERTS`
 * Responder's TLS link certificate
-* For TLSSECRETS:
+* For TLSSECRETS (no easy access from `crypto/tls`):
   - TLS master secret
-  - client TLS hello
-  - server TLS hello
-* Initiator's authenticate key
+  - client random from TLS hello
+  - server random from TLS hello
+* Initiator's authenticate key (CERTS cell)
+
+(Note TvdW/gotor seems to [skip this part](https://github.com/TvdW/gotor/blob/eee85183f0dae7c618f0906bbe80e4d0f376179d/onionconnection.go#L246-L247).)
