@@ -104,6 +104,13 @@ Now we can use the control protocol to test circuit creation. For example
 extendcircuit 0 pearl,test002a,test003r
 ```
 
+Internal tor logs can also be useful. Within chutney you'll find them under
+`net/nodes`. For example try
+
+```
+grep pearl net/nodes/*/*.log
+```
+
 ## Forking `crypto/tls`
 
 Painful and will no doubt have unforseen consequences.
