@@ -48,3 +48,16 @@ Requirements:
 * Initiator's authenticate key (CERTS cell)
 
 (Note TvdW/gotor seems to [skip this part](https://github.com/TvdW/gotor/blob/eee85183f0dae7c618f0906bbe80e4d0f376179d/onionconnection.go#L246-L247).)
+
+## Hashing: `CLOG` and `SLOG`
+
+Construction and verification of `AUTHENTICATE` cells requires SHA-256 hashes
+of inbound and outbound traffic.
+
+Note that conveniently, the [`hash.Hash`](https://golang.org/pkg/hash/#Hash)
+interface includes `io.Writer`.
+
+* On the reader side the [`io.TeeReader`](https://golang.org/pkg/io/#TeeReader)
+  interface looks useful to tee traffic out to a hash.
+* On the writer side, we could use
+  [`io.MultiWriter`](https://golang.org/pkg/io/#MultiWriter).
