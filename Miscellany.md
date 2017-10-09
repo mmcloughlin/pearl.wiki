@@ -111,6 +111,12 @@ Internal tor logs can also be useful. Within chutney you'll find them under
 grep pearl net/nodes/*/*.log
 ```
 
+## Debug Logging in chutney
+
+Edit the `common.i` torrc template:
+
+https://github.com/torproject/chutney/blob/f19023554c6b400b6b3b665993ed788b872fa55b/torrc_templates/common.i#L55-L56
+
 ## Inspecting and Verifying Certificates with OpenSSL CLI
 
 To take a look at a DER encoded certificate
