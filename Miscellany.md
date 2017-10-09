@@ -111,6 +111,85 @@ Internal tor logs can also be useful. Within chutney you'll find them under
 grep pearl net/nodes/*/*.log
 ```
 
+## Inspecting and Verifying Certificates with OpenSSL CLI
+
+To take a look at a DER encoded certificate
+
+```bash
+$ openssl x509 -inform DER -in AUTH -text
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            61:61:5d:9c:d3:bf:d2:48
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: CN=www.p2is7lpywx.com
+        Validity
+            Not Before: May  9 00:39:19 2017 GMT
+            Not After : Mar 11 00:39:19 2018 GMT
+        Subject: CN=www.ph3bgzmiegpcry2lvf.net
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+            RSA Public Key: (2048 bit)
+                Modulus (2048 bit):
+                    00:ac:18:da:46:d6:fd:26:dd:a5:63:2c:14:c7:ec:
+                    1b:07:d3:53:75:b1:69:fc:6e:df:ef:b4:fb:69:a8:
+                    bd:9c:0a:b6:32:49:73:85:61:53:93:51:d2:64:53:
+                    1e:94:6f:20:6e:90:aa:dc:11:42:ff:9b:92:90:f7:
+                    c4:56:72:0f:3b:0b:97:c9:a9:30:e7:a3:b4:f8:0b:
+                    49:af:e1:c7:68:ae:6d:57:ac:65:da:1d:40:d7:da:
+                    f4:a7:6c:14:19:7a:3d:7a:50:78:26:ee:6d:12:e8:
+                    50:95:c4:72:ae:cd:46:5b:d8:d6:8c:89:92:49:f2:
+                    32:2a:bf:87:9b:34:33:bf:51:6e:b7:bc:0d:e8:24:
+                    eb:d2:ab:56:8c:04:ed:9f:c5:f8:51:82:18:a4:93:
+                    31:c9:78:0c:46:92:0b:dd:48:b0:fd:90:15:49:a2:
+                    cd:ae:d1:0c:51:7c:5c:f3:9d:a8:30:18:49:01:95:
+                    72:fa:35:1e:5f:20:88:b7:fd:88:eb:bb:93:72:64:
+                    57:e2:ec:a9:b5:e2:98:4e:82:f9:c9:5d:46:93:41:
+                    6e:9c:bf:83:45:4f:69:cc:42:69:77:59:89:fb:9a:
+                    21:e1:b5:df:98:a9:1d:04:48:1e:f1:68:89:73:f0:
+                    07:e4:84:40:73:bb:49:61:b6:6e:83:15:3d:73:c8:
+                    c5:35
+                Exponent: 65537 (0x10001)
+    Signature Algorithm: sha256WithRSAEncryption
+        8e:69:23:06:7e:06:9e:0f:b2:20:37:ee:27:b1:8a:70:8d:6d:
+        3d:22:7a:54:b6:14:54:71:ed:35:23:8a:4b:83:a6:61:d1:ef:
+        41:3b:77:45:72:55:4f:f0:94:a6:b1:1e:87:53:85:46:69:e4:
+        2b:90:5e:09:7c:09:e9:0b:08:c0:7c:d5:9a:40:0f:d9:1e:47:
+        ff:c7:23:78:48:f0:a0:d7:6d:a8:70:b7:f9:73:d7:e6:68:c1:
+        d4:e6:8a:38:7a:8e:63:27:07:2f:41:28:65:d9:06:e7:f8:13:
+        a5:6c:23:60:89:4f:d8:fb:cf:dd:35:fa:4d:19:c6:b9:df:54:
+        64:a7
+-----BEGIN CERTIFICATE-----
+MIICRTCCAa6gAwIBAgIIYWFdnNO/0kgwDQYJKoZIhvcNAQELBQAwHTEbMBkGA1UE
+AxMSd3d3LnAyaXM3bHB5d3guY29tMB4XDTE3MDUwOTAwMzkxOVoXDTE4MDMxMTAw
+MzkxOVowJTEjMCEGA1UEAxMad3d3LnBoM2Jnem1pZWdwY3J5Mmx2Zi5uZXQwggEi
+MA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCsGNpG1v0m3aVjLBTH7BsH01N1
+sWn8bt/vtPtpqL2cCrYySXOFYVOTUdJkUx6UbyBukKrcEUL/m5KQ98RWcg87C5fJ
+qTDno7T4C0mv4cdorm1XrGXaHUDX2vSnbBQZej16UHgm7m0S6FCVxHKuzUZb2NaM
+iZJJ8jIqv4ebNDO/UW63vA3oJOvSq1aMBO2fxfhRghikkzHJeAxGkgvdSLD9kBVJ
+os2u0QxRfFzznagwGEkBlXL6NR5fIIi3/Yjru5NyZFfi7Km14phOgvnJXUaTQW6c
+v4NFT2nMQml3WYn7miHhtd+YqR0ESB7xaIlz8AfkhEBzu0lhtm6DFT1zyMU1AgMB
+AAGjAjAAMA0GCSqGSIb3DQEBCwUAA4GBAI5pIwZ+Bp4PsiA37iexinCNbT0ielS2
+FFRx7TUjikuDpmHR70E7d0VyVU/wlKaxHodThUZp5CuQXgl8CekLCMB81ZpAD9ke
+R//HI3hI8KDXbahwt/lz1+ZowdTmijh6jmMnBy9BKGXZBuf4E6VsI2CJT9j7z901
++k0ZxrnfVGSn
+-----END CERTIFICATE-----
+```
+
+Convert to PEM if necessary
+
+```
+openssl x509 -inform DER -in AUTH -out AUTH.pem
+```
+
+Verify signature
+
+```bash
+$ openssl verify -verbose -CAfile IDENTITY.pem AUTH.pem
+AUTH.pem: OK
+```
+
 ## Forking `crypto/tls`
 
 Painful and will no doubt have unforseen consequences.
