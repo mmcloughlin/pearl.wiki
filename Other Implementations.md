@@ -1,3 +1,11 @@
+## References
+
+* Handle `RELAY_EXTEND`
+  - https://github.com/GaloisInc/haskell-tor/blob/e5bfe82f63722292df5634686195f85e3a7857b2/src/Tor/Circuit.hs#L579
+  - https://github.com/torproject/tor/blob/master/src/or/circuitbuild.c#L1227
+* Directing circuit cells
+  - https://github.com/GaloisInc/haskell-tor/blob/e5bfe82f63722292df5634686195f85e3a7857b2/src/Tor/Link.hs#L85
+
 ## Ctor types and architecture
 
 For some helpful context see
