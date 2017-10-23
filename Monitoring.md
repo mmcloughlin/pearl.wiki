@@ -1,15 +1,23 @@
-Logging:
+## Logging
 
 * https://github.com/uber-go/zap
 * https://github.com/inconshreveable/log15
 
-Tracing:
+## Tracing
 
 * https://github.com/jaegertracing/jaeger
 * https://github.com/sourcegraph/appdash
 * https://github.com/spacemonkeygo/monkit
 
-Metrics:
+## Metrics
 
 * https://github.com/uber-go/tally
 * https://github.com/armon/go-metrics
+
+There are an unbelieveable number of wrappers and helpers:
+
+* https://godoc.org/github.com/jaegertracing/jaeger-lib/metrics
+* https://github.com/go-kit/kit/tree/master/metrics
+* https://godoc.org/github.com/go-kit/kit/metrics/provider
+* https://github.com/jaegertracing/jaeger/tree/master/pkg/metrics (cli
+  builders)
