@@ -23,6 +23,7 @@
 
 * https://github.com/uber-go/tally
 * https://github.com/armon/go-metrics
+* https://golang.org/pkg/expvar/
 
 There are an unbelieveable number of wrappers and helpers:
 
