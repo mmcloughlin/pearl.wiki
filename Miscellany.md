@@ -117,6 +117,28 @@ Edit the `common.i` torrc template:
 
 https://github.com/torproject/chutney/blob/f19023554c6b400b6b3b665993ed788b872fa55b/torrc_templates/common.i#L55-L56
 
+## Disabling NTor handshake
+
+This is useful for forcing testing of the older TAP handshake.
+
+The `UseNtorHandshake` configuration option was deprecated. But we can go back
+to an older version. Compile from the `tor-0.2.8.7` tag of the repo.
+
+For me this involved:
+
+```bash
+$ git checkout tor-0.2.8.7
+$ # cleanup repository ...
+$ ./configure --disable-asciidoc --with-openssl-dir=/usr/local/opt/openssl
+$ make install
+$ tor --version
+Tor version 0.2.8.7 (git-263088633a63982a).
+```
+
+Now the use of ntor can be controlled with the `UseNTorHandshake` parameter.
+
+https://github.com/torproject/tor/blob/tor-0.2.8.7/doc/tor.1.txt#L1457-L1465
+
 ## Inspecting and Verifying Certificates with OpenSSL CLI
 
 To take a look at a DER encoded certificate
