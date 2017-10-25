@@ -24,6 +24,11 @@ Alternative Golang SSL libraries:
 * https://github.com/spacemonkeygo/openssl
 * [ztls](https://github.com/zmap/zgrab/tree/master/ztools/ztls)
 
+Network metrics and status:
+
+* [metrics](https://metrics.torproject.org)
+* [consensus-health](https://consensus-health.torproject.org)
+
 ## Etymology
 
 [Pearl onion](https://en.wikipedia.org/wiki/Pearl_onion)
