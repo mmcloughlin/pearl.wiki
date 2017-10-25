@@ -28,6 +28,8 @@ Network metrics and status:
 
 * [metrics](https://metrics.torproject.org)
 * [consensus-health](https://consensus-health.torproject.org)
+* [all server descriptors (from tor26)](http://86.59.21.38/tor/server/all)
+* [consensus (from tor26)](http://86.59.21.38/tor/status-vote/current/consensus)
 
 ## Etymology
 
