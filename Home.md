@@ -36,6 +36,7 @@ Network metrics and status:
 * [Design Question: Channel Closing](https://groups.google.com/forum/#!msg/golang-nuts/pZwdYRGxCIk/qpbHxRRPJdUJ)
 * [Close Channels Gracefully in Golang](http://www.tapirgames.com/blog/golang-channel-closing)
 * [Go channels are bad and you should feel bad](http://www.jtolds.com/writing/2016/03/go-channels-are-bad-and-you-should-feel-bad/)
+* [Select on `sync.Cond`](https://github.com/golang/go/issues/16620)
 
 ## Etymology
 
