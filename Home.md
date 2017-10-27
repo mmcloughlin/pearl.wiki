@@ -31,6 +31,12 @@ Network metrics and status:
 * [all server descriptors (from tor26)](http://86.59.21.38/tor/server/all)
 * [consensus (from tor26)](http://86.59.21.38/tor/status-vote/current/consensus)
 
+## Concurrency
+
+* [Design Question: Channel Closing](https://groups.google.com/forum/#!msg/golang-nuts/pZwdYRGxCIk/qpbHxRRPJdUJ)
+* [Close Channels Gracefully in Golang](http://www.tapirgames.com/blog/golang-channel-closing)
+* [Go channels are bad and you should feel bad](http://www.jtolds.com/writing/2016/03/go-channels-are-bad-and-you-should-feel-bad/)
+
 ## Etymology
 
 [Pearl onion](https://en.wikipedia.org/wiki/Pearl_onion)
