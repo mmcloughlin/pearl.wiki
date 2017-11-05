@@ -4,6 +4,7 @@ The handshake flow is as follows.
 
 https://github.com/torproject/torspec/blob/f66d1826c0b32d307898bba081dbf8ef598d4037/tor-spec.txt#L257-L263
 
+```
    The initiator then sends a VERSIONS cell to the responder, which then
    replies with a VERSIONS cell; they have then negotiated a Tor
    protocol version.  Assuming that the version they negotiate is 3 or higher
@@ -11,6 +12,7 @@ https://github.com/torproject/torspec/blob/f66d1826c0b32d307898bba081dbf8ef598d4
    responder sends a CERTS cell, an AUTH_CHALLENGE cell, and a NETINFO
    cell to the initiator, which may send either CERTS, AUTHENTICATE,
    NETINFO if it wants to authenticate, or just NETINFO if it does not.
+```
 
 This was not initially clear to me, but it seems clients may decide to skip
 this part of the handshake. This is confirmed in the source code:
